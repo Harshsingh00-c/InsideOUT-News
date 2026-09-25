@@ -1,7 +1,7 @@
 import axios from "axios";
 import SearchLog from "../models/SearchLog.js";
 
-const API_KEY = process.env.NEWS_API_KEY || "05af217cf9af4fbeb4cdb83e8f4f14d2";
+const API_KEY = process.env.NEWS_API_KEY || "pub_6d704efff27944a8b981c37c3da3ab46";
 const url = "https://newsapi.org/v2/everything?q=";
 
 export const getNews = async (req, res) => {
