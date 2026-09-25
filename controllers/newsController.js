@@ -1,1 +1,1 @@
-export * from "../backend/controllers_newsController.js";
+export * from "../backend/controllers/newsController.js";

@@ -1,1 +1,1 @@
-export { default } from "../backend/models_SearchLog.js";
+export { default } from "../backend/models/SearchLog.js";
